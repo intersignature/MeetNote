@@ -1,0 +1,48 @@
+name: MeetNote
+options:
+  bundleIdPrefix: com.meetnote
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+
+packages:
+  KeyboardShortcuts:
+    url: https://github.com/sindresorhus/KeyboardShortcuts
+    from: "2.0.0"
+
+targets:
+  MeetNote:
+    type: application
+    platform: macOS
+    sources:
+      - path: MeetNote
+    resources:
+      - path: MeetNote/Resources
+    info:
+      path: MeetNote/Info.plist
+      properties:
+        LSUIElement: true
+        NSMicrophoneUsageDescription: "MeetNote needs microphone access to record your voice during meetings."
+        NSAppleEventsUsageDescription: "MeetNote needs to read browser tabs to detect Google Meet sessions."
+        NSScreenCaptureDescription: "MeetNote needs screen recording permission to capture system audio from Google Meet."
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+    entitlements:
+      path: MeetNote/MeetNote.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+        com.apple.security.device.audio-input: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.automation.apple-events: true
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        PRODUCT_BUNDLE_IDENTIFIER: com.meetnote.MeetNote
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        ENABLE_HARDENED_RUNTIME: true
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "Apple Development"
+        DEVELOPMENT_TEAM: L4D9F78GB2   # Sirichai Binchai (Personal Team)
+    dependencies:
+      - package: KeyboardShortcuts

@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01039E79C83B7E3E5CC0BFB5 /* VideoSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E40BC662E4159FE29D447CC /* VideoSampler.swift */; };
+		031D3A9099E6CC1A7120519E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3D6B778FBAF2B5356F7E7C /* SettingsView.swift */; };
+		0AB72187FC48754E95D3E331 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88D8A43BBD1F683C2BFC668E /* AppLogger.swift */; };
+		0B20ADF1D83B3E90208FF94A /* VideoSamplingMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1822626E9D524DBDE56C1C31 /* VideoSamplingMode.swift */; };
+		14A659013B742141475D8987 /* APIKeyValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E197F4DB25B53134CCF09F9 /* APIKeyValidator.swift */; };
+		36B0A9CF21E7B807B89D7EB7 /* MeetNoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 632D6CE7F22AF5124FBCA67F /* MeetNoteApp.swift */; };
+		44D3159A7D032F1422BB2A8A /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD77A262EC97DF30596742A0 /* AppState.swift */; };
+		4D918DCAC66BD4045A96160A /* MeetingDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF53F1935EB9DB394DFB193 /* MeetingDetector.swift */; };
+		50F9E52490C04253B675A4AA /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102EAE54A5C692CFD546221B /* ClaudeService.swift */; };
+		6F17A11B7DCC7D758477A9C6 /* NotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8693E64B8F49D9269A6485CF /* NotionService.swift */; };
+		7154523B1D1F203951041837 /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDBE6983A8BFCFC2D340608C /* AudioRecorder.swift */; };
+		798120AF71BB9116BE7BED1C /* Meeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD870714F7089AFF219A094B /* Meeting.swift */; };
+		7DABD05A097DDFB5ED67ABB5 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F3732F545957384EFA813A /* RecordButton.swift */; };
+		87CE17CEC4891653FEF259D9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73770A4AB76475B772F46432 /* Theme.swift */; };
+		90FA637592A305D64651E8C4 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 7AC6344BD8468C099101D8DA /* KeyboardShortcuts */; };
+		94E9C0938B612C88F9614321 /* GradientCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260769C890C71EE5EE12A155 /* GradientCard.swift */; };
+		9DBE19ED58A4039B9990A65D /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19EA9712B7442E8722C9D3C1 /* MenuBarView.swift */; };
+		9EDD5AAC5995E5DC30CAC6A4 /* WhisperService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE45587CA8B1E1C8A52F058E /* WhisperService.swift */; };
+		A59BA0CD61B596FE6FD23ACA /* OpenAINotesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1EF25E63310856EA89DA778 /* OpenAINotesService.swift */; };
+		BC89ADF6B6D0A5B7D5923A3A /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC18CD580D472B5862502A2E /* HistoryView.swift */; };
+		C14A9E9008AF6F8647DC86F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A56388C7C78913352A457FF4 /* Assets.xcassets */; };
+		C1F722843E45EF7838FD650C /* SaveDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 645A1EFB1CF2B39FC4F2903A /* SaveDestination.swift */; };
+		C830A1CFF9AAD05ED1BDE4A9 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F47495E83E9E227A00A04318 /* KeychainHelper.swift */; };
+		D4FE981CE9A376C11036141C /* ObsidianService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9C25BF6C908AECA7ACF182 /* ObsidianService.swift */; };
+		DF0F5E990AE8BB11B2FAA06E /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 751817676A966C6016B7AB2B /* AppSettings.swift */; };
+		F87D93B745CB8D369207CD8E /* NotesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FB40440B34FC26E9DBDDC57 /* NotesService.swift */; };
+		FECD201FD9AF059436ACABA7 /* StatusIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC5EAE56C35B302162C40CCC /* StatusIndicator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		102EAE54A5C692CFD546221B /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		1822626E9D524DBDE56C1C31 /* VideoSamplingMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoSamplingMode.swift; sourceTree = "<group>"; };
+		19EA9712B7442E8722C9D3C1 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		260769C890C71EE5EE12A155 /* GradientCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientCard.swift; sourceTree = "<group>"; };
+		3723E95C492A519E52C4C3FE /* MeetNote.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MeetNote.entitlements; sourceTree = "<group>"; };
+		3A55D23A199E71BE0F9A43CE /* MeetNote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetNote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E3D6B778FBAF2B5356F7E7C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4E197F4DB25B53134CCF09F9 /* APIKeyValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeyValidator.swift; sourceTree = "<group>"; };
+		632D6CE7F22AF5124FBCA67F /* MeetNoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetNoteApp.swift; sourceTree = "<group>"; };
+		645A1EFB1CF2B39FC4F2903A /* SaveDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveDestination.swift; sourceTree = "<group>"; };
+		73770A4AB76475B772F46432 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		751817676A966C6016B7AB2B /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		8693E64B8F49D9269A6485CF /* NotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionService.swift; sourceTree = "<group>"; };
+		88D8A43BBD1F683C2BFC668E /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		8E40BC662E4159FE29D447CC /* VideoSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoSampler.swift; sourceTree = "<group>"; };
+		90F3732F545957384EFA813A /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
+		9BF53F1935EB9DB394DFB193 /* MeetingDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingDetector.swift; sourceTree = "<group>"; };
+		9FB40440B34FC26E9DBDDC57 /* NotesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesService.swift; sourceTree = "<group>"; };
+		A1EF25E63310856EA89DA778 /* OpenAINotesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAINotesService.swift; sourceTree = "<group>"; };
+		A56388C7C78913352A457FF4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AC18CD580D472B5862502A2E /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		BD870714F7089AFF219A094B /* Meeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting.swift; sourceTree = "<group>"; };
+		CE45587CA8B1E1C8A52F058E /* WhisperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperService.swift; sourceTree = "<group>"; };
+		DC9C25BF6C908AECA7ACF182 /* ObsidianService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsidianService.swift; sourceTree = "<group>"; };
+		DD77A262EC97DF30596742A0 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		E1AA452441421C9B72A503B8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F47495E83E9E227A00A04318 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		FC5EAE56C35B302162C40CCC /* StatusIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusIndicator.swift; sourceTree = "<group>"; };
+		FDBE6983A8BFCFC2D340608C /* AudioRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorder.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		422C9E65ED6C6F6B5CDA1254 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90FA637592A305D64651E8C4 /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03872CD4CECE5CE133DF6A2A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4E197F4DB25B53134CCF09F9 /* APIKeyValidator.swift */,
+				88D8A43BBD1F683C2BFC668E /* AppLogger.swift */,
+				102EAE54A5C692CFD546221B /* ClaudeService.swift */,
+				F47495E83E9E227A00A04318 /* KeychainHelper.swift */,
+				9FB40440B34FC26E9DBDDC57 /* NotesService.swift */,
+				8693E64B8F49D9269A6485CF /* NotionService.swift */,
+				DC9C25BF6C908AECA7ACF182 /* ObsidianService.swift */,
+				A1EF25E63310856EA89DA778 /* OpenAINotesService.swift */,
+				8E40BC662E4159FE29D447CC /* VideoSampler.swift */,
+				CE45587CA8B1E1C8A52F058E /* WhisperService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		31B36FE2DB8C7B0EF5F6B96E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				751817676A966C6016B7AB2B /* AppSettings.swift */,
+				BD870714F7089AFF219A094B /* Meeting.swift */,
+				645A1EFB1CF2B39FC4F2903A /* SaveDestination.swift */,
+				1822626E9D524DBDE56C1C31 /* VideoSamplingMode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		32CC0FCAEE3A23F07067A907 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A55D23A199E71BE0F9A43CE /* MeetNote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5347E17063078ED2292775A6 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				AC18CD580D472B5862502A2E /* HistoryView.swift */,
+				19EA9712B7442E8722C9D3C1 /* MenuBarView.swift */,
+				3E3D6B778FBAF2B5356F7E7C /* SettingsView.swift */,
+				73770A4AB76475B772F46432 /* Theme.swift */,
+				82DBD8A022F2C379C6A0C1DA /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		62DB073758044AE60D23D235 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DD77A262EC97DF30596742A0 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6B82D4C7D5C99F6C76529AB7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A56388C7C78913352A457FF4 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		82DBD8A022F2C379C6A0C1DA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				260769C890C71EE5EE12A155 /* GradientCard.swift */,
+				90F3732F545957384EFA813A /* RecordButton.swift */,
+				FC5EAE56C35B302162C40CCC /* StatusIndicator.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		DADF11A7898EC5DBB2201B82 /* Monitors */ = {
+			isa = PBXGroup;
+			children = (
+				FDBE6983A8BFCFC2D340608C /* AudioRecorder.swift */,
+				9BF53F1935EB9DB394DFB193 /* MeetingDetector.swift */,
+			);
+			path = Monitors;
+			sourceTree = "<group>";
+		};
+		F1065FF191B44B30B07CA6ED /* MeetNote */ = {
+			isa = PBXGroup;
+			children = (
+				E1AA452441421C9B72A503B8 /* Info.plist */,
+				3723E95C492A519E52C4C3FE /* MeetNote.entitlements */,
+				632D6CE7F22AF5124FBCA67F /* MeetNoteApp.swift */,
+				62DB073758044AE60D23D235 /* App */,
+				31B36FE2DB8C7B0EF5F6B96E /* Models */,
+				DADF11A7898EC5DBB2201B82 /* Monitors */,
+				6B82D4C7D5C99F6C76529AB7 /* Resources */,
+				03872CD4CECE5CE133DF6A2A /* Services */,
+				5347E17063078ED2292775A6 /* UI */,
+			);
+			path = MeetNote;
+			sourceTree = "<group>";
+		};
+		FFCA668994975FB0868D8838 = {
+			isa = PBXGroup;
+			children = (
+				F1065FF191B44B30B07CA6ED /* MeetNote */,
+				32CC0FCAEE3A23F07067A907 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA6F9D006BA884B3659F31A1 /* MeetNote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 180EB0EAB5B48AFC2A5408EF /* Build configuration list for PBXNativeTarget "MeetNote" */;
+			buildPhases = (
+				816BA9601492EC4E2116F3FC /* Sources */,
+				2C005EABEBC891E1A6C1C73A /* Resources */,
+				422C9E65ED6C6F6B5CDA1254 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeetNote;
+			packageProductDependencies = (
+				7AC6344BD8468C099101D8DA /* KeyboardShortcuts */,
+			);
+			productName = MeetNote;
+			productReference = 3A55D23A199E71BE0F9A43CE /* MeetNote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		19D95275200426121ADC13E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CA6F9D006BA884B3659F31A1 = {
+						DevelopmentTeam = L4D9F78GB2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1B98BFDB66DC520E04B1851C /* Build configuration list for PBXProject "MeetNote" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FFCA668994975FB0868D8838;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0BA3A0CE40BA6833A4448D04 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 32CC0FCAEE3A23F07067A907 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA6F9D006BA884B3659F31A1 /* MeetNote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2C005EABEBC891E1A6C1C73A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C14A9E9008AF6F8647DC86F5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		816BA9601492EC4E2116F3FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14A659013B742141475D8987 /* APIKeyValidator.swift in Sources */,
+				0AB72187FC48754E95D3E331 /* AppLogger.swift in Sources */,
+				DF0F5E990AE8BB11B2FAA06E /* AppSettings.swift in Sources */,
+				44D3159A7D032F1422BB2A8A /* AppState.swift in Sources */,
+				7154523B1D1F203951041837 /* AudioRecorder.swift in Sources */,
+				50F9E52490C04253B675A4AA /* ClaudeService.swift in Sources */,
+				94E9C0938B612C88F9614321 /* GradientCard.swift in Sources */,
+				BC89ADF6B6D0A5B7D5923A3A /* HistoryView.swift in Sources */,
+				C830A1CFF9AAD05ED1BDE4A9 /* KeychainHelper.swift in Sources */,
+				36B0A9CF21E7B807B89D7EB7 /* MeetNoteApp.swift in Sources */,
+				798120AF71BB9116BE7BED1C /* Meeting.swift in Sources */,
+				4D918DCAC66BD4045A96160A /* MeetingDetector.swift in Sources */,
+				9DBE19ED58A4039B9990A65D /* MenuBarView.swift in Sources */,
+				F87D93B745CB8D369207CD8E /* NotesService.swift in Sources */,
+				6F17A11B7DCC7D758477A9C6 /* NotionService.swift in Sources */,
+				D4FE981CE9A376C11036141C /* ObsidianService.swift in Sources */,
+				A59BA0CD61B596FE6FD23ACA /* OpenAINotesService.swift in Sources */,
+				7DABD05A097DDFB5ED67ABB5 /* RecordButton.swift in Sources */,
+				C1F722843E45EF7838FD650C /* SaveDestination.swift in Sources */,
+				031D3A9099E6CC1A7120519E /* SettingsView.swift in Sources */,
+				FECD201FD9AF059436ACABA7 /* StatusIndicator.swift in Sources */,
+				87CE17CEC4891653FEF259D9 /* Theme.swift in Sources */,
+				01039E79C83B7E3E5CC0BFB5 /* VideoSampler.swift in Sources */,
+				0B20ADF1D83B3E90208FF94A /* VideoSamplingMode.swift in Sources */,
+				9EDD5AAC5995E5DC30CAC6A4 /* WhisperService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5A769639E052758BA759DBC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		997CD799C6C4ABE38AF36E00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MeetNote/MeetNote.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = L4D9F78GB2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = MeetNote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.meetnote.MeetNote;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A2447498F0844EAAD2EDA9D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MeetNote/MeetNote.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = L4D9F78GB2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = MeetNote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.meetnote.MeetNote;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EDEB07458626C4F45C32B234 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		180EB0EAB5B48AFC2A5408EF /* Build configuration list for PBXNativeTarget "MeetNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2447498F0844EAAD2EDA9D6 /* Debug */,
+				997CD799C6C4ABE38AF36E00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1B98BFDB66DC520E04B1851C /* Build configuration list for PBXProject "MeetNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A769639E052758BA759DBC9 /* Debug */,
+				EDEB07458626C4F45C32B234 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0BA3A0CE40BA6833A4448D04 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7AC6344BD8468C099101D8DA /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0BA3A0CE40BA6833A4448D04 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 19D95275200426121ADC13E6 /* Project object */;
+}
