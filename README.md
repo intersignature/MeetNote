@@ -6,6 +6,20 @@ When you join a meeting, MeetNote detects it in your browser, starts recording s
 
 It also supports optional screen recording to capture slide content, per-speaker transcription by keeping mic and system audio on separate tracks, and a manual import flow for processing recordings you already have on disk.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/images/menu-bar-idle.png" alt="Menu bar popover — idle, with recent meetings" width="360">
+  &nbsp;&nbsp;
+  <img src="docs/images/menu-bar-recording.png" alt="Menu bar popover — recording in progress" width="360">
+</p>
+<p align="center"><em>Menu bar popover — idle (left) and recording (right, with Mic / System / Screen capture indicators)</em></p>
+
+<p align="center">
+  <img src="docs/images/settings.png" alt="Settings window" width="640">
+</p>
+<p align="center"><em>Settings — API keys, notes provider, transcription, and save destination</em></p>
+
 ## Features
 
 - **Auto-detect** Google Meet in Chrome, Safari, Arc, or Brave — no click required to start
